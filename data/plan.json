@@ -1,0 +1,3953 @@
+{
+ "format": "tracker-plan/1",
+ "id": "hibrido-castellon-2027",
+ "name": "Híbrido · Media Castellón",
+ "description": "11 semanas · 5 días de fuerza + 3 de running",
+ "start": "2026-11-16",
+ "end": "2027-01-31",
+ "goal": {
+  "name": "Media Maratón Castellón",
+  "date": "2027-01-31"
+ },
+ "weeks": {
+  "1": {
+   "phase": "Base",
+   "note": "Arrancamos con poco volumen. No te excedas en los rodajes suaves."
+  },
+  "2": {
+   "phase": "Base",
+   "note": "Subimos el largo pensando en el 6 de diciembre."
+  },
+  "3": {
+   "phase": "Base",
+   "note": "Semana del maratón con tu amigo. Pierna recortada y sin Brazos."
+  },
+  "4": {
+   "phase": "Absorción",
+   "note": "Absorción tras los 25 km y viaje a Nápoles: todo de lunes a jueves."
+  },
+  "5": {
+   "phase": "Base",
+   "note": "Última semana del Bloque 1, la más exigente. Primera toma de ritmo de media en el largo."
+  },
+  "6": {
+   "phase": "Descarga + Navidad",
+   "note": "Descarga que coincide con Navidad: entrenas de lunes a jueves. Lo que no corras del 25 al 27 no se recupera."
+  },
+  "7": {
+   "phase": "Reenganche",
+   "note": "Reenganche con vacaciones del 1 al 3. Lo clave: el largo del lunes y la sesión del jueves."
+  },
+  "8": {
+   "phase": "Específico",
+   "note": "Bloque específico. Fíjate en cómo te sientes en los 6 km a ritmo de media."
+  },
+  "9": {
+   "phase": "Específico (pico)",
+   "note": "Semana pico (~38 km). Si los bloques a ritmo MM salen cómodos, ese es tu ritmo de carrera."
+  },
+  "10": {
+   "phase": "Afinado",
+   "note": "Afinado: menos volumen, misma intensidad."
+  },
+  "11": {
+   "phase": "Carrera",
+   "note": "Semana de carrera. Confía en el trabajo hecho."
+  }
+ },
+ "days": [
+  {
+   "date": "2026-11-16",
+   "week": 1,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "4 × 1 km a umbral, 2 min de trote",
+     "details": "Umbral 4:50–5:00/km: cómodamente duro. Calentamiento 2 km suaves + 4 pasadas de 20 s; vuelta a la calma 1,5 km.",
+     "km": 8,
+     "optional": false,
+     "id": "2026-11-16-0"
+    },
+    {
+     "type": "gym",
+     "name": "Empuje",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press de banca",
+       "sets": "3",
+       "reps": "8",
+       "rpe": "7",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Codos a 45°, tensión en las piernas."
+      },
+      {
+       "name": "Press inclinado con mancuernas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": "Retracción escapular, tensión en las piernas."
+      },
+      {
+       "name": "Press militar con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": "Glúteos activos, core apretado, codos hacia delante y arriba."
+      },
+      {
+       "name": "Vuelos laterales",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo."
+      },
+      {
+       "name": "Press francés",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "7",
+       "rest": "1 min",
+       "notes": "Codos juntos. Si molesta el codo: tríceps en polea con barra recta."
+      },
+      {
+       "name": "Tríceps en polea",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "7",
+       "rest": "1 min",
+       "notes": "Sin balanceo, codos quietos."
+      },
+      {
+       "name": "Vuelos posteriores",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "7",
+       "rest": "1 min",
+       "notes": "Banco inclinado o peck deck invertido."
+      }
+     ],
+     "note": "",
+     "id": "2026-11-16-1"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "week": 1,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Tracción",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Remo con barra",
+       "sets": "3",
+       "reps": "8",
+       "rpe": "7",
+       "rest": "2-3 min",
+       "notes": "Enfoque en dorsales."
+      },
+      {
+       "name": "Dorsalera agarre prono",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Remo T",
+       "sets": "3",
+       "reps": "8",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo a un brazo en máquina",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Bíceps cabeza larga",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "7",
+       "rest": "1 min",
+       "notes": "Curl en banco inclinado o parado."
+      },
+      {
+       "name": "Bíceps cabeza corta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "7",
+       "rest": "1 min",
+       "notes": "Scott, araña o barra con agarre abierto."
+      }
+     ],
+     "note": "",
+     "id": "2026-11-17-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "week": 1,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Pierna",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Sentadilla",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "7",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Profundidad, abdomen en tensión."
+      },
+      {
+       "name": "Peso muerto rumano con mancuernas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": "Tempo 3-1-1. Cadera atrás, estira femorales."
+      },
+      {
+       "name": "Prensa 45°",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": "Pies altos y algo abiertos, bajada profunda sin despegar la pelvis: foco glúteo."
+      },
+      {
+       "name": "Curl femoral",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Tobillo flojo. Si el jueves notas isquios cargados, quítalo esa semana."
+      },
+      {
+       "name": "Extensión de cuádriceps",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Pausa arriba de 1 s, excéntrica controlada."
+      },
+      {
+       "name": "Gemelos de pie",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Estira abajo, sin rebotar."
+      }
+     ],
+     "note": "",
+     "id": "2026-11-18-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "week": 1,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Rodaje suave 5 km + 4 pasadas",
+     "details": "Ritmo conversacional (5:55–6:20/km). Pasadas: 20 s al 95 % con 45-60 s de trote, en la segunda mitad.",
+     "km": 5,
+     "optional": false,
+     "id": "2026-11-19-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "week": 1,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Torso + abdominales",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press inclinado con barra",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "7",
+       "rest": "2-3 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo agarre supino",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Press militar con barra",
+       "sets": "3",
+       "reps": "8",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": "Aprieta glúteos y abdomen."
+      },
+      {
+       "name": "Vuelos laterales pesados",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Mínimo balanceo, trabajo en el deltoides."
+      },
+      {
+       "name": "Cruces de poleas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Junta los codos, foco pectoral."
+      },
+      {
+       "name": "Tríceps con soga",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Codos quietos. Quítalo si haces Brazos el domingo."
+      },
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-11-20-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "week": 1,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Largo 10 km",
+     "details": "Ritmo conversacional (5:55–6:20/km).",
+     "km": 10,
+     "optional": false,
+     "id": "2026-11-21-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "week": 1,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Brazos + abdominales",
+     "optional": true,
+     "exercises": [
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Extensión de tríceps con soga",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Curl con barra Z agarre cerrado",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Extensión de tríceps en polea barra recta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Curl araña con mancuernas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Extensión de tríceps a un brazo en polea",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-11-22-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "week": 2,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Rodaje suave 6 km + 4 pasadas",
+     "details": "Ritmo conversacional (5:55–6:20/km). Pasadas: 20 s al 95 % con 45-60 s de trote, en la segunda mitad.",
+     "km": 6,
+     "optional": false,
+     "id": "2026-11-23-0"
+    },
+    {
+     "type": "gym",
+     "name": "Empuje",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press de banca",
+       "sets": "4",
+       "reps": "1x6 + 3x8",
+       "rpe": "7.5",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Codos a 45°, tensión en las piernas."
+      },
+      {
+       "name": "Press inclinado con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "7.5",
+       "rest": "1-2 min",
+       "notes": "Retracción escapular, tensión en las piernas."
+      },
+      {
+       "name": "Press militar con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "7.5",
+       "rest": "1-2 min",
+       "notes": "Glúteos activos, core apretado, codos hacia delante y arriba."
+      },
+      {
+       "name": "Vuelos laterales",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo."
+      },
+      {
+       "name": "Press francés",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "7.5",
+       "rest": "1 min",
+       "notes": "Codos juntos. Si molesta el codo: tríceps en polea con barra recta."
+      },
+      {
+       "name": "Tríceps en polea",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, codos quietos."
+      },
+      {
+       "name": "Vuelos posteriores",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Banco inclinado o peck deck invertido."
+      }
+     ],
+     "note": "",
+     "id": "2026-11-23-1"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "week": 2,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Tracción",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Remo con barra",
+       "sets": "4",
+       "reps": "6-8",
+       "rpe": "7.5",
+       "rest": "2-3 min",
+       "notes": "Enfoque en dorsales."
+      },
+      {
+       "name": "Dorsalera agarre prono",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "7.5",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Remo T",
+       "sets": "3",
+       "reps": "8",
+       "rpe": "7.5",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo a un brazo en máquina",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Bíceps cabeza larga",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "7.5",
+       "rest": "1 min",
+       "notes": "Curl en banco inclinado o parado."
+      },
+      {
+       "name": "Bíceps cabeza corta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Scott, araña o barra con agarre abierto."
+      }
+     ],
+     "note": "",
+     "id": "2026-11-24-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "week": 2,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Pierna",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Sentadilla",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "7",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Profundidad, abdomen en tensión."
+      },
+      {
+       "name": "Peso muerto rumano con mancuernas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": "Tempo 3-1-1. Cadera atrás, estira femorales."
+      },
+      {
+       "name": "Prensa 45°",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Pies altos y algo abiertos, bajada profunda sin despegar la pelvis: foco glúteo."
+      },
+      {
+       "name": "Curl femoral",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Tobillo flojo. Si el jueves notas isquios cargados, quítalo esa semana."
+      },
+      {
+       "name": "Extensión de cuádriceps",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Pausa arriba de 1 s, excéntrica controlada."
+      },
+      {
+       "name": "Gemelos de pie",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Estira abajo, sin rebotar."
+      }
+     ],
+     "note": "",
+     "id": "2026-11-25-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "week": 2,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "3 × 1,5 km a umbral, 2 min de trote",
+     "details": "Umbral 4:50–5:00/km: cómodamente duro. Calentamiento 2 km suaves + 4 pasadas de 20 s; vuelta a la calma 1,5 km.",
+     "km": 8.5,
+     "optional": false,
+     "id": "2026-11-26-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "week": 2,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Torso + abdominales",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press inclinado con barra",
+       "sets": "4",
+       "reps": "10",
+       "rpe": "7.5",
+       "rest": "2-3 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo agarre supino",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "7.5",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Press militar con barra",
+       "sets": "3",
+       "reps": "8",
+       "rpe": "7.5",
+       "rest": "1-2 min",
+       "notes": "Aprieta glúteos y abdomen."
+      },
+      {
+       "name": "Vuelos laterales pesados",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Mínimo balanceo, trabajo en el deltoides."
+      },
+      {
+       "name": "Cruces de poleas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Junta los codos, foco pectoral."
+      },
+      {
+       "name": "Tríceps con soga",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Codos quietos. Quítalo si haces Brazos el domingo."
+      },
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-11-27-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "week": 2,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Largo 13 km",
+     "details": "Ritmo conversacional (5:55–6:20/km). Prueba un gel.",
+     "km": 13,
+     "optional": false,
+     "id": "2026-11-28-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "week": 2,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Brazos + abdominales",
+     "optional": true,
+     "exercises": [
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Extensión de tríceps con soga",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Curl con barra Z agarre cerrado",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Extensión de tríceps en polea barra recta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Curl araña con mancuernas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Extensión de tríceps a un brazo en polea",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-11-29-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "week": 3,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Rodaje suave 25 min + 6 pasadas",
+     "details": "Ritmo conversacional (5:55–6:20/km). Pasadas: 20 s al 95 % con 45-60 s de trote, en la segunda mitad.",
+     "km": 5,
+     "optional": false,
+     "id": "2026-11-30-0"
+    },
+    {
+     "type": "gym",
+     "name": "Empuje",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press de banca",
+       "sets": "4",
+       "reps": "6-8",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Codos a 45°, tensión en las piernas."
+      },
+      {
+       "name": "Press inclinado con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Retracción escapular, tensión en las piernas."
+      },
+      {
+       "name": "Press militar con mancuernas",
+       "sets": "4",
+       "reps": "8-10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Glúteos activos, core apretado, codos hacia delante y arriba."
+      },
+      {
+       "name": "Vuelos laterales",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Sin balanceo."
+      },
+      {
+       "name": "Press francés",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Codos juntos. Si molesta el codo: tríceps en polea con barra recta."
+      },
+      {
+       "name": "Tríceps en polea",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, codos quietos."
+      },
+      {
+       "name": "Vuelos posteriores",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Banco inclinado o peck deck invertido."
+      }
+     ],
+     "note": "",
+     "id": "2026-11-30-1"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "week": 3,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Tracción",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Remo con barra",
+       "sets": "4",
+       "reps": "6-8",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": "Enfoque en dorsales."
+      },
+      {
+       "name": "Dorsalera agarre prono",
+       "sets": "4",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Remo T",
+       "sets": "3",
+       "reps": "8",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo a un brazo en máquina",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Bíceps cabeza larga",
+       "sets": "4",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Curl en banco inclinado o parado."
+      },
+      {
+       "name": "Bíceps cabeza corta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Scott, araña o barra con agarre abierto."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-01-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "week": 3,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Pierna (recortada)",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Sentadilla",
+       "sets": "2",
+       "reps": "8",
+       "rpe": "7",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Profundidad, abdomen en tensión."
+      },
+      {
+       "name": "Peso muerto rumano con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "7.5",
+       "rest": "1-2 min",
+       "notes": "Tempo 3-1-1. Cadera atrás, estira femorales."
+      },
+      {
+       "name": "Prensa 45°",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": "Pies altos y algo abiertos, bajada profunda sin despegar la pelvis: foco glúteo."
+      },
+      {
+       "name": "Curl femoral",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Tobillo flojo. Si el jueves notas isquios cargados, quítalo esa semana."
+      },
+      {
+       "name": "Extensión de cuádriceps",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Pausa arriba de 1 s, excéntrica controlada."
+      },
+      {
+       "name": "Gemelos de pie",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Estira abajo, sin rebotar."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-02-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "week": 3,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Rodaje suave 5 km",
+     "details": "Ritmo conversacional (5:55–6:20/km).",
+     "km": 5,
+     "optional": false,
+     "id": "2026-12-03-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "week": 3,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Torso + abdominales",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press inclinado con barra",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo agarre supino",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Press militar con barra",
+       "sets": "4",
+       "reps": "6-8",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Aprieta glúteos y abdomen."
+      },
+      {
+       "name": "Vuelos laterales pesados",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Mínimo balanceo, trabajo en el deltoides."
+      },
+      {
+       "name": "Cruces de poleas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Junta los codos, foco pectoral."
+      },
+      {
+       "name": "Tríceps con soga",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Codos quietos. Quítalo si haces Brazos el domingo."
+      },
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-12-04-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "week": 3,
+   "sessions": []
+  },
+  {
+   "date": "2026-12-06",
+   "week": 3,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Largo con tu amigo: 25 km a 5:08/km",
+     "details": "Planificado 21 km suaves; hecho 25 km a 5:08/km.",
+     "km": 25,
+     "optional": false,
+     "milestone": "25 km",
+     "id": "2026-12-06-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "week": 4,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Empuje",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press de banca",
+       "sets": "4",
+       "reps": "1x5 + 3x6",
+       "rpe": "8.5",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Codos a 45°, tensión en las piernas."
+      },
+      {
+       "name": "Press inclinado con mancuernas",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Retracción escapular, tensión en las piernas."
+      },
+      {
+       "name": "Press militar con mancuernas",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Glúteos activos, core apretado, codos hacia delante y arriba."
+      },
+      {
+       "name": "Vuelos laterales",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Sin balanceo."
+      },
+      {
+       "name": "Press francés",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Codos juntos. Si molesta el codo: tríceps en polea con barra recta."
+      },
+      {
+       "name": "Tríceps en polea",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Sin balanceo, codos quietos."
+      },
+      {
+       "name": "Vuelos posteriores",
+       "sets": "3",
+       "reps": "15",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Banco inclinado o peck deck invertido."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-07-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "week": 4,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Largo 10 km (adelantado por el viaje)",
+     "details": "Ritmo conversacional (5:55–6:20/km).",
+     "km": 10,
+     "optional": false,
+     "id": "2026-12-08-0"
+    },
+    {
+     "type": "gym",
+     "name": "Tracción + abdominales",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Remo con barra",
+       "sets": "4",
+       "reps": "6",
+       "rpe": "8.5",
+       "rest": "2-3 min",
+       "notes": "Enfoque en dorsales."
+      },
+      {
+       "name": "Dorsalera agarre prono",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Remo T",
+       "sets": "3",
+       "reps": "8",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo a un brazo en máquina",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Bíceps cabeza larga",
+       "sets": "4",
+       "reps": "10",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Curl en banco inclinado o parado."
+      },
+      {
+       "name": "Bíceps cabeza corta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Scott, araña o barra con agarre abierto."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-12-08-1"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "week": 4,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Pierna",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Sentadilla",
+       "sets": "4",
+       "reps": "6",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Profundidad, abdomen en tensión."
+      },
+      {
+       "name": "Peso muerto rumano con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Tempo 3-1-1. Cadera atrás, estira femorales."
+      },
+      {
+       "name": "Prensa 45°",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Pies altos y algo abiertos, bajada profunda sin despegar la pelvis: foco glúteo."
+      },
+      {
+       "name": "Curl femoral",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Tobillo flojo. Si el jueves notas isquios cargados, quítalo esa semana."
+      },
+      {
+       "name": "Extensión de cuádriceps",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Pausa arriba de 1 s, excéntrica controlada."
+      },
+      {
+       "name": "Gemelos de pie",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Estira abajo, sin rebotar."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-09-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "week": 4,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "4 × 1 km a umbral, 2 min de trote",
+     "details": "Umbral 4:50–5:00/km: cómodamente duro. Calentamiento 2 km suaves + 4 pasadas de 20 s; vuelta a la calma 1,5 km. Si vienes cargado, córrelo suave.",
+     "km": 8,
+     "optional": false,
+     "id": "2026-12-10-0"
+    },
+    {
+     "type": "gym",
+     "name": "Torso + abdominales",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press inclinado con barra",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "8.5",
+       "rest": "2-3 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo agarre supino",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Press militar con barra",
+       "sets": "4",
+       "reps": "6",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Aprieta glúteos y abdomen."
+      },
+      {
+       "name": "Vuelos laterales pesados",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Mínimo balanceo, trabajo en el deltoides."
+      },
+      {
+       "name": "Cruces de poleas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Junta los codos, foco pectoral."
+      },
+      {
+       "name": "Tríceps con soga",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Codos quietos. Quítalo si haces Brazos el domingo."
+      },
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-12-10-1"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "week": 4,
+   "sessions": []
+  },
+  {
+   "date": "2026-12-12",
+   "week": 4,
+   "sessions": []
+  },
+  {
+   "date": "2026-12-13",
+   "week": 4,
+   "sessions": []
+  },
+  {
+   "date": "2026-12-14",
+   "week": 5,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Rodaje suave 6 km + 6 pasadas",
+     "details": "Ritmo conversacional (5:55–6:20/km). Pasadas: 20 s al 95 % con 45-60 s de trote, en la segunda mitad.",
+     "km": 6,
+     "optional": false,
+     "id": "2026-12-14-0"
+    },
+    {
+     "type": "gym",
+     "name": "Empuje",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press de banca",
+       "sets": "4",
+       "reps": "5",
+       "rpe": "9",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Codos a 45°, tensión en las piernas."
+      },
+      {
+       "name": "Press inclinado con mancuernas",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Retracción escapular, tensión en las piernas."
+      },
+      {
+       "name": "Press militar con mancuernas",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Glúteos activos, core apretado, codos hacia delante y arriba."
+      },
+      {
+       "name": "Vuelos laterales",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Sin balanceo."
+      },
+      {
+       "name": "Press francés",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Codos juntos. Si molesta el codo: tríceps en polea con barra recta."
+      },
+      {
+       "name": "Tríceps en polea",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Sin balanceo, codos quietos."
+      },
+      {
+       "name": "Vuelos posteriores",
+       "sets": "3",
+       "reps": "15",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Banco inclinado o peck deck invertido."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-14-1"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "week": 5,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Tracción",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Remo con barra",
+       "sets": "4",
+       "reps": "6",
+       "rpe": "9",
+       "rest": "2-3 min",
+       "notes": "Enfoque en dorsales."
+      },
+      {
+       "name": "Dorsalera agarre prono",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Dominadas",
+       "sets": "3",
+       "reps": "6-8",
+       "rpe": "9",
+       "rest": "2-3 min",
+       "notes": "Prono o neutro. Más de 8 reps: lastre. Menos de 6: goma o asistida.",
+       "bodyweight": true
+      },
+      {
+       "name": "Remo a un brazo en máquina",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Bíceps cabeza larga",
+       "sets": "4",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Curl en banco inclinado o parado."
+      },
+      {
+       "name": "Bíceps cabeza corta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9-10",
+       "rest": "1 min",
+       "notes": "Scott, araña o barra con agarre abierto."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-15-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "week": 5,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Pierna",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Sentadilla",
+       "sets": "4",
+       "reps": "6",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Profundidad, abdomen en tensión."
+      },
+      {
+       "name": "Peso muerto rumano con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Tempo 3-1-1. Cadera atrás, estira femorales."
+      },
+      {
+       "name": "Prensa 45°",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Pies altos y algo abiertos, bajada profunda sin despegar la pelvis: foco glúteo."
+      },
+      {
+       "name": "Curl femoral",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Tobillo flojo. Si el jueves notas isquios cargados, quítalo esa semana."
+      },
+      {
+       "name": "Extensión de cuádriceps",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Pausa arriba de 1 s, excéntrica controlada."
+      },
+      {
+       "name": "Gemelos de pie",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Estira abajo, sin rebotar."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-16-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "week": 5,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "3 × 2 km a umbral, 2 min de trote",
+     "details": "Umbral 4:50–5:00/km: cómodamente duro. Calentamiento 2 km suaves + 4 pasadas de 20 s; vuelta a la calma 1,5 km.",
+     "km": 10,
+     "optional": false,
+     "id": "2026-12-17-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "week": 5,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Torso + abdominales",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press inclinado con barra",
+       "sets": "4",
+       "reps": "6",
+       "rpe": "9",
+       "rest": "2-3 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo agarre supino",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Press militar con barra",
+       "sets": "4",
+       "reps": "6",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Aprieta glúteos y abdomen."
+      },
+      {
+       "name": "Vuelos laterales pesados",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Mínimo balanceo, trabajo en el deltoides."
+      },
+      {
+       "name": "Cruces de poleas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Junta los codos, foco pectoral."
+      },
+      {
+       "name": "Tríceps con soga",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Codos quietos. Quítalo si haces Brazos el domingo."
+      },
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-12-18-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "week": 5,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Largo 15 km: 12 suaves + 3 a ritmo MM",
+     "details": "Últimos 3 km a 5:15/km.",
+     "km": 15,
+     "optional": false,
+     "id": "2026-12-19-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "week": 5,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Brazos + abdominales",
+     "optional": true,
+     "exercises": [
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Extensión de tríceps con soga",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Curl con barra Z agarre cerrado",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Extensión de tríceps en polea barra recta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Curl araña con mancuernas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Extensión de tríceps a un brazo en polea",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-12-20-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "week": 6,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Rodaje suave 5 km + 4 pasadas",
+     "details": "Ritmo conversacional (5:55–6:20/km). Pasadas: 20 s al 95 % con 45-60 s de trote, en la segunda mitad.",
+     "km": 5,
+     "optional": false,
+     "id": "2026-12-21-0"
+    },
+    {
+     "type": "gym",
+     "name": "Empuje (descarga)",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press de banca",
+       "sets": "2",
+       "reps": "8",
+       "rpe": "6-7",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Codos a 45°, tensión en las piernas."
+      },
+      {
+       "name": "Press inclinado con mancuernas",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "6-7",
+       "rest": "1-2 min",
+       "notes": "Retracción escapular, tensión en las piernas."
+      },
+      {
+       "name": "Press militar con mancuernas",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "6-7",
+       "rest": "1-2 min",
+       "notes": "Glúteos activos, core apretado, codos hacia delante y arriba."
+      },
+      {
+       "name": "Vuelos laterales",
+       "sets": "2",
+       "reps": "14",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Sin balanceo."
+      },
+      {
+       "name": "Press francés",
+       "sets": "2",
+       "reps": "10-12",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Codos juntos. Si molesta el codo: tríceps en polea con barra recta."
+      },
+      {
+       "name": "Tríceps en polea",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Sin balanceo, codos quietos."
+      },
+      {
+       "name": "Vuelos posteriores",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Banco inclinado o peck deck invertido."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-21-1"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "week": 6,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Pierna (descarga)",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Sentadilla",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "6-7",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Profundidad, abdomen en tensión."
+      },
+      {
+       "name": "Peso muerto rumano con mancuernas",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "6-7",
+       "rest": "1-2 min",
+       "notes": "Tempo 3-1-1. Cadera atrás, estira femorales."
+      },
+      {
+       "name": "Prensa 45°",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "6-7",
+       "rest": "1-2 min",
+       "notes": "Pies altos y algo abiertos, bajada profunda sin despegar la pelvis: foco glúteo."
+      },
+      {
+       "name": "Curl femoral",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Tobillo flojo. Si el jueves notas isquios cargados, quítalo esa semana."
+      },
+      {
+       "name": "Extensión de cuádriceps",
+       "sets": "2",
+       "reps": "14",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Pausa arriba de 1 s, excéntrica controlada."
+      },
+      {
+       "name": "Gemelos de pie",
+       "sets": "2",
+       "reps": "14",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Estira abajo, sin rebotar."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-22-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "week": 6,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Tracción (descarga)",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Remo con barra",
+       "sets": "2",
+       "reps": "8",
+       "rpe": "6-7",
+       "rest": "2-3 min",
+       "notes": "Enfoque en dorsales."
+      },
+      {
+       "name": "Dorsalera agarre prono",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "6-7",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Dominadas",
+       "sets": "2",
+       "reps": "6",
+       "rpe": "6-7",
+       "rest": "2-3 min",
+       "notes": "Prono o neutro. Más de 8 reps: lastre. Menos de 6: goma o asistida.",
+       "bodyweight": true
+      },
+      {
+       "name": "Remo a un brazo en máquina",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Bíceps cabeza larga",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Curl en banco inclinado o parado."
+      },
+      {
+       "name": "Bíceps cabeza corta",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Scott, araña o barra con agarre abierto."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-23-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "week": 6,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Test 10K a fondo",
+     "details": "2 km de calentamiento + 10K a tope en llano + 1 km suave. Si sale en ≤ 47:30, el ritmo MM pasa a 5:00–5:05.",
+     "km": 13,
+     "optional": false,
+     "milestone": "Test 10K",
+     "id": "2026-12-24-0"
+    },
+    {
+     "type": "gym",
+     "name": "Torso + abdominales (descarga)",
+     "optional": true,
+     "exercises": [
+      {
+       "name": "Press inclinado con barra",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "6-7",
+       "rest": "2-3 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo agarre supino",
+       "sets": "2",
+       "reps": "14",
+       "rpe": "6-7",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Press militar con barra",
+       "sets": "2",
+       "reps": "8",
+       "rpe": "6-7",
+       "rest": "1-2 min",
+       "notes": "Aprieta glúteos y abdomen."
+      },
+      {
+       "name": "Vuelos laterales pesados",
+       "sets": "2",
+       "reps": "14",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Mínimo balanceo, trabajo en el deltoides."
+      },
+      {
+       "name": "Cruces de poleas",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Junta los codos, foco pectoral."
+      },
+      {
+       "name": "Tríceps con soga",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Codos quietos. Quítalo si haces Brazos el domingo."
+      },
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "2",
+       "reps": "10-12",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "2",
+       "reps": "10-12",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "2",
+       "reps": "10-12",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-12-24-1"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "week": 6,
+   "sessions": []
+  },
+  {
+   "date": "2026-12-26",
+   "week": 6,
+   "sessions": []
+  },
+  {
+   "date": "2026-12-27",
+   "week": 6,
+   "sessions": []
+  },
+  {
+   "date": "2026-12-28",
+   "week": 7,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Largo 15 km (adelantado por el viaje)",
+     "details": "Ritmo conversacional (5:55–6:20/km). Gel en el min 40 y 80.",
+     "km": 15,
+     "optional": false,
+     "id": "2026-12-28-0"
+    },
+    {
+     "type": "gym",
+     "name": "Empuje",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press de banca",
+       "sets": "4",
+       "reps": "5",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Codos a 45°, tensión en las piernas."
+      },
+      {
+       "name": "Press inclinado con descenso controlado",
+       "sets": "3",
+       "reps": "8",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Mancuernas. Bajada en 2 s, retracción escapular."
+      },
+      {
+       "name": "Press militar con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Glúteos activos, core apretado, codos hacia delante y arriba."
+      },
+      {
+       "name": "Vuelos laterales",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Sin balanceo."
+      },
+      {
+       "name": "Peck deck",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Piensa en juntar los codos."
+      },
+      {
+       "name": "Tríceps en polea",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, codos quietos."
+      },
+      {
+       "name": "Vuelos posteriores",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Banco inclinado o peck deck invertido."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-28-1"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "week": 7,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Tracción + abdominales",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Remo con barra",
+       "sets": "4",
+       "reps": "6-8",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": "Enfoque en dorsales."
+      },
+      {
+       "name": "Dorsalera agarre neutro",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Dorsalera agarre prono",
+       "sets": "3",
+       "reps": "8",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Dominadas",
+       "sets": "3",
+       "reps": "6-8",
+       "rpe": "9",
+       "rest": "2-3 min",
+       "notes": "Prono o neutro. Más de 8 reps: lastre. Menos de 6: goma o asistida.",
+       "bodyweight": true
+      },
+      {
+       "name": "Remo a un brazo en máquina",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Bíceps cabeza larga",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Curl en banco inclinado o parado."
+      },
+      {
+       "name": "Bíceps cabeza corta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Scott, araña o barra con agarre abierto."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-12-29-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "week": 7,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Pierna",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Sentadilla",
+       "sets": "3",
+       "reps": "5",
+       "rpe": "7.5",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Profundidad, abdomen en tensión."
+      },
+      {
+       "name": "Peso muerto rumano con barra",
+       "sets": "3",
+       "reps": "8",
+       "rpe": "7.5",
+       "rest": "1-2 min",
+       "notes": "Tempo 3-1-1. Cadera atrás."
+      },
+      {
+       "name": "Prensa 45°",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Pies altos y algo abiertos, bajada profunda sin despegar la pelvis: foco glúteo."
+      },
+      {
+       "name": "Curl femoral",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Tobillo flojo. Si el jueves notas isquios cargados, quítalo esa semana."
+      },
+      {
+       "name": "Extensión de cuádriceps",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Pausa arriba de 1 s, excéntrica controlada."
+      },
+      {
+       "name": "Gemelos de pie",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Estira abajo, sin rebotar."
+      }
+     ],
+     "note": "",
+     "id": "2026-12-30-0"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "week": 7,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "3 × 3 km a ritmo MM, 90 s de trote",
+     "details": "Ritmo de media (5:15/km de referencia; 5:00–5:05 si el test 10K sale en ≤ 47:30). Calentamiento 2 km suaves + 4 pasadas de 20 s; vuelta a la calma 1,5 km. Alternativa: San Silvestre, como mucho a umbral.",
+     "km": 13,
+     "optional": false,
+     "id": "2026-12-31-0"
+    },
+    {
+     "type": "gym",
+     "name": "Torso + abdominales",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press inclinado con barra",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo agarre supino",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Press militar con barra",
+       "sets": "3",
+       "reps": "6",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Aprieta glúteos y abdomen."
+      },
+      {
+       "name": "Vuelos laterales pesados",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Mínimo balanceo, trabajo en el deltoides."
+      },
+      {
+       "name": "Cruces de poleas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Junta los codos, foco pectoral."
+      },
+      {
+       "name": "Tríceps con soga",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Codos quietos. Quítalo si haces Brazos el domingo."
+      },
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2026-12-31-1"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "week": 7,
+   "sessions": []
+  },
+  {
+   "date": "2027-01-02",
+   "week": 7,
+   "sessions": []
+  },
+  {
+   "date": "2027-01-03",
+   "week": 7,
+   "sessions": []
+  },
+  {
+   "date": "2027-01-04",
+   "week": 8,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Rodaje suave 7 km + 4 pasadas",
+     "details": "Ritmo conversacional (5:55–6:20/km). Pasadas: 20 s al 95 % con 45-60 s de trote, en la segunda mitad.",
+     "km": 7,
+     "optional": false,
+     "id": "2027-01-04-0"
+    },
+    {
+     "type": "gym",
+     "name": "Empuje",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press de banca",
+       "sets": "4",
+       "reps": "4",
+       "rpe": "8.5",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Codos a 45°, tensión en las piernas."
+      },
+      {
+       "name": "Press inclinado con descenso controlado",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Mancuernas. Bajada en 2 s, retracción escapular."
+      },
+      {
+       "name": "Press militar con mancuernas",
+       "sets": "4",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Glúteos activos, core apretado, codos hacia delante y arriba."
+      },
+      {
+       "name": "Vuelos laterales",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Sin balanceo."
+      },
+      {
+       "name": "Peck deck",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Piensa en juntar los codos."
+      },
+      {
+       "name": "Tríceps en polea",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Sin balanceo, codos quietos."
+      },
+      {
+       "name": "Vuelos posteriores",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Banco inclinado o peck deck invertido."
+      }
+     ],
+     "note": "",
+     "id": "2027-01-04-1"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "week": 8,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Tracción",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Remo con barra",
+       "sets": "4",
+       "reps": "6",
+       "rpe": "8.5",
+       "rest": "2-3 min",
+       "notes": "Enfoque en dorsales."
+      },
+      {
+       "name": "Dorsalera agarre neutro",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Dorsalera agarre prono",
+       "sets": "4",
+       "reps": "2x8 + 2x6",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Dominadas",
+       "sets": "3",
+       "reps": "6-8",
+       "rpe": "9",
+       "rest": "2-3 min",
+       "notes": "Prono o neutro. Más de 8 reps: lastre. Menos de 6: goma o asistida.",
+       "bodyweight": true
+      },
+      {
+       "name": "Remo a un brazo en máquina",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Bíceps cabeza larga",
+       "sets": "4",
+       "reps": "10",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Curl en banco inclinado o parado."
+      },
+      {
+       "name": "Bíceps cabeza corta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Scott, araña o barra con agarre abierto."
+      }
+     ],
+     "note": "",
+     "id": "2027-01-05-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "week": 8,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Pierna",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Sentadilla",
+       "sets": "3",
+       "reps": "5",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Profundidad, abdomen en tensión."
+      },
+      {
+       "name": "Peso muerto rumano con barra",
+       "sets": "3",
+       "reps": "6",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Tempo 3-1-1. Cadera atrás."
+      },
+      {
+       "name": "Prensa 45°",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Pies altos y algo abiertos, bajada profunda sin despegar la pelvis: foco glúteo."
+      },
+      {
+       "name": "Curl femoral",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Tobillo flojo. Si el jueves notas isquios cargados, quítalo esa semana."
+      },
+      {
+       "name": "Extensión de cuádriceps",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Pausa arriba de 1 s, excéntrica controlada."
+      },
+      {
+       "name": "Gemelos de pie",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Estira abajo, sin rebotar."
+      }
+     ],
+     "note": "",
+     "id": "2027-01-06-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "week": 8,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "4 × 2 km a umbral, 2 min de trote",
+     "details": "Umbral 4:50–5:00/km: cómodamente duro. Calentamiento 2 km suaves + 4 pasadas de 20 s; vuelta a la calma 1,5 km.",
+     "km": 12.5,
+     "optional": false,
+     "id": "2027-01-07-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "week": 8,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Torso + abdominales",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press inclinado con barra",
+       "sets": "4",
+       "reps": "6",
+       "rpe": "8.5",
+       "rest": "2-3 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo agarre supino",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Press militar con barra",
+       "sets": "3",
+       "reps": "6",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Aprieta glúteos y abdomen."
+      },
+      {
+       "name": "Vuelos laterales pesados",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Mínimo balanceo, trabajo en el deltoides."
+      },
+      {
+       "name": "Cruces de poleas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Junta los codos, foco pectoral."
+      },
+      {
+       "name": "Tríceps con soga",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Codos quietos. Quítalo si haces Brazos el domingo."
+      },
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2027-01-08-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "week": 8,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Largo 17 km: 9 suaves + 6 a ritmo MM + 2 suaves",
+     "details": "Z2 de verdad hasta el bloque. Geles en el min 40 y 80.",
+     "km": 17,
+     "optional": false,
+     "id": "2027-01-09-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "week": 8,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Brazos + abdominales",
+     "optional": true,
+     "exercises": [
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Extensión de tríceps con soga",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Curl con barra Z agarre cerrado",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Extensión de tríceps en polea barra recta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Curl araña con mancuernas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Extensión de tríceps a un brazo en polea",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2027-01-10-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "week": 9,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Rodaje suave 7 km + 4 pasadas",
+     "details": "Ritmo conversacional (5:55–6:20/km). Pasadas: 20 s al 95 % con 45-60 s de trote, en la segunda mitad.",
+     "km": 7,
+     "optional": false,
+     "id": "2027-01-11-0"
+    },
+    {
+     "type": "gym",
+     "name": "Empuje",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press de banca",
+       "sets": "4",
+       "reps": "1x3 + 3x5",
+       "rpe": "9",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Codos a 45°, tensión en las piernas."
+      },
+      {
+       "name": "Press inclinado con descenso controlado",
+       "sets": "4",
+       "reps": "6-8",
+       "rpe": "9",
+       "rest": "1-2 min",
+       "notes": "Mancuernas. Bajada en 2 s, retracción escapular."
+      },
+      {
+       "name": "Press militar con mancuernas",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "9",
+       "rest": "1-2 min",
+       "notes": "Glúteos activos, core apretado, codos hacia delante y arriba."
+      },
+      {
+       "name": "Vuelos laterales",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Sin balanceo."
+      },
+      {
+       "name": "Peck deck",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Piensa en juntar los codos."
+      },
+      {
+       "name": "Tríceps en polea",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Sin balanceo, codos quietos."
+      },
+      {
+       "name": "Vuelos posteriores",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Banco inclinado o peck deck invertido."
+      }
+     ],
+     "note": "",
+     "id": "2027-01-11-1"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "week": 9,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Tracción",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Remo con barra",
+       "sets": "4",
+       "reps": "5",
+       "rpe": "9",
+       "rest": "2-3 min",
+       "notes": "Enfoque en dorsales."
+      },
+      {
+       "name": "Dorsalera agarre neutro",
+       "sets": "4",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Dorsalera agarre prono",
+       "sets": "4",
+       "reps": "2x8 + 2x6",
+       "rpe": "9",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Dominadas",
+       "sets": "3",
+       "reps": "6-8",
+       "rpe": "9",
+       "rest": "2-3 min",
+       "notes": "Prono o neutro. Más de 8 reps: lastre. Menos de 6: goma o asistida.",
+       "bodyweight": true
+      },
+      {
+       "name": "Remo a un brazo en máquina",
+       "sets": "4",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Bíceps cabeza larga",
+       "sets": "4",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Curl en banco inclinado o parado."
+      },
+      {
+       "name": "Bíceps cabeza corta",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Scott, araña o barra con agarre abierto."
+      }
+     ],
+     "note": "",
+     "id": "2027-01-12-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "week": 9,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Pierna",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Sentadilla",
+       "sets": "3",
+       "reps": "4",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Profundidad, abdomen en tensión."
+      },
+      {
+       "name": "Peso muerto rumano con barra",
+       "sets": "3",
+       "reps": "6",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Tempo 3-1-1. Cadera atrás."
+      },
+      {
+       "name": "Prensa 45°",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "8.5",
+       "rest": "1-2 min",
+       "notes": "Pies altos y algo abiertos, bajada profunda sin despegar la pelvis: foco glúteo."
+      },
+      {
+       "name": "Curl femoral",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Tobillo flojo. Si el jueves notas isquios cargados, quítalo esa semana."
+      },
+      {
+       "name": "Extensión de cuádriceps",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Pausa arriba de 1 s, excéntrica controlada."
+      },
+      {
+       "name": "Gemelos de pie",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Estira abajo, sin rebotar."
+      }
+     ],
+     "note": "",
+     "id": "2027-01-13-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "week": 9,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "2 × 4 km a ritmo MM, 3 min de trote",
+     "details": "Ritmo de media (5:15/km de referencia; 5:00–5:05 si el test 10K sale en ≤ 47:30). Calentamiento 2 km suaves + 4 pasadas de 20 s; vuelta a la calma 1,5 km.",
+     "km": 12,
+     "optional": false,
+     "id": "2027-01-14-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "week": 9,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Torso + abdominales",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press inclinado con barra",
+       "sets": "4",
+       "reps": "6",
+       "rpe": "9",
+       "rest": "2-3 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo agarre supino",
+       "sets": "4",
+       "reps": "8",
+       "rpe": "9",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Press militar con barra",
+       "sets": "3",
+       "reps": "5",
+       "rpe": "9",
+       "rest": "1-2 min",
+       "notes": "Aprieta glúteos y abdomen."
+      },
+      {
+       "name": "Vuelos laterales pesados",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Mínimo balanceo, trabajo en el deltoides."
+      },
+      {
+       "name": "Cruces de poleas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Junta los codos, foco pectoral."
+      },
+      {
+       "name": "Tríceps con soga",
+       "sets": "4",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Codos quietos. Quítalo si haces Brazos el domingo."
+      },
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "4",
+       "reps": "10-12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "10-12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2027-01-15-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "week": 9,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Largo 19 km, últimos 3 a ritmo MM",
+     "details": "Ritmo conversacional (5:55–6:20/km). Geles en el min 40 y 80.",
+     "km": 19,
+     "optional": false,
+     "id": "2027-01-16-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "week": 9,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Brazos + abdominales",
+     "optional": true,
+     "exercises": [
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Extensión de tríceps con soga",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Curl con barra Z agarre cerrado",
+       "sets": "3",
+       "reps": "10",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Extensión de tríceps en polea barra recta",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Curl araña con mancuernas",
+       "sets": "3",
+       "reps": "12",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Extensión de tríceps a un brazo en polea",
+       "sets": "3",
+       "reps": "14",
+       "rpe": "9",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "3",
+       "reps": "12-15",
+       "rpe": "8.5",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2027-01-17-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "week": 10,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Rodaje suave 6 km + 4 pasadas",
+     "details": "Ritmo conversacional (5:55–6:20/km). Pasadas: 20 s al 95 % con 45-60 s de trote, en la segunda mitad.",
+     "km": 6,
+     "optional": false,
+     "id": "2027-01-18-0"
+    },
+    {
+     "type": "gym",
+     "name": "Empuje",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press de banca",
+       "sets": "3",
+       "reps": "4",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Codos a 45°, tensión en las piernas."
+      },
+      {
+       "name": "Press inclinado con descenso controlado",
+       "sets": "2",
+       "reps": "8",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Mancuernas. Bajada en 2 s, retracción escapular."
+      },
+      {
+       "name": "Press militar con mancuernas",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Glúteos activos, core apretado, codos hacia delante y arriba."
+      },
+      {
+       "name": "Vuelos laterales",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo."
+      },
+      {
+       "name": "Peck deck",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Piensa en juntar los codos."
+      },
+      {
+       "name": "Tríceps en polea",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, codos quietos."
+      },
+      {
+       "name": "Vuelos posteriores",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Banco inclinado o peck deck invertido."
+      }
+     ],
+     "note": "",
+     "id": "2027-01-18-1"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "week": 10,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Tracción",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Remo con barra",
+       "sets": "3",
+       "reps": "6",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": "Enfoque en dorsales."
+      },
+      {
+       "name": "Dorsalera agarre neutro",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Dorsalera agarre prono",
+       "sets": "2",
+       "reps": "8",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Dominadas",
+       "sets": "2",
+       "reps": "6",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": "Prono o neutro. Más de 8 reps: lastre. Menos de 6: goma o asistida.",
+       "bodyweight": true
+      },
+      {
+       "name": "Remo a un brazo en máquina",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Bíceps cabeza larga",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Curl en banco inclinado o parado."
+      },
+      {
+       "name": "Bíceps cabeza corta",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Scott, araña o barra con agarre abierto."
+      }
+     ],
+     "note": "",
+     "id": "2027-01-19-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "week": 10,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Pierna",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Sentadilla",
+       "sets": "2",
+       "reps": "5",
+       "rpe": "7",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Profundidad, abdomen en tensión."
+      },
+      {
+       "name": "Peso muerto rumano con barra",
+       "sets": "2",
+       "reps": "8",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": "Tempo 3-1-1. Cadera atrás."
+      },
+      {
+       "name": "Prensa 45°",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "7",
+       "rest": "1-2 min",
+       "notes": "Pies altos y algo abiertos, bajada profunda sin despegar la pelvis: foco glúteo."
+      },
+      {
+       "name": "Curl femoral",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Tobillo flojo. Si el jueves notas isquios cargados, quítalo esa semana."
+      },
+      {
+       "name": "Extensión de cuádriceps",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Pausa arriba de 1 s, excéntrica controlada."
+      },
+      {
+       "name": "Gemelos de pie",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Estira abajo, sin rebotar."
+      }
+     ],
+     "note": "",
+     "id": "2027-01-20-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "week": 10,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "5 × 1 km a umbral, 90 s de trote",
+     "details": "Umbral 4:50–5:00/km: cómodamente duro. Calentamiento 2 km suaves + 4 pasadas de 20 s; vuelta a la calma 1,5 km.",
+     "km": 9.5,
+     "optional": false,
+     "id": "2027-01-21-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "week": 10,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Torso + abdominales",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press inclinado con barra",
+       "sets": "3",
+       "reps": "6",
+       "rpe": "8",
+       "rest": "2-3 min",
+       "notes": ""
+      },
+      {
+       "name": "Remo agarre supino",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": ""
+      },
+      {
+       "name": "Press militar con barra",
+       "sets": "2",
+       "reps": "6",
+       "rpe": "8",
+       "rest": "1-2 min",
+       "notes": "Aprieta glúteos y abdomen."
+      },
+      {
+       "name": "Vuelos laterales pesados",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Mínimo balanceo, trabajo en el deltoides."
+      },
+      {
+       "name": "Cruces de poleas",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Junta los codos, foco pectoral."
+      },
+      {
+       "name": "Tríceps con soga",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Codos quietos. Quítalo si haces Brazos el domingo."
+      },
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2027-01-22-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "week": 10,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Largo 14 km: 7 suaves + 5 a ritmo MM + 2 suaves",
+     "details": "Ensayo general: desayuno, geles y equipación.",
+     "km": 14,
+     "optional": false,
+     "id": "2027-01-23-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "week": 10,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Brazos + abdominales",
+     "optional": true,
+     "exercises": [
+      {
+       "name": "Curl de bíceps con mancuernas",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Quítalo de Torso si haces Brazos el domingo."
+      },
+      {
+       "name": "Extensión de tríceps con soga",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Curl con barra Z agarre cerrado",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Extensión de tríceps en polea barra recta",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": ""
+      },
+      {
+       "name": "Crunch en máquina",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Enrolla la columna, sin tirar con los brazos."
+      },
+      {
+       "name": "Elevación de piernas colgado",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "8",
+       "rest": "1 min",
+       "notes": "Sin balanceo, sube la pelvis. Tope de reps: lastre.",
+       "bodyweight": true
+      }
+     ],
+     "note": "",
+     "id": "2027-01-24-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "week": 11,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Rodaje suave 5 km + 4 pasadas",
+     "details": "Ritmo conversacional (5:55–6:20/km). Pasadas: 20 s al 95 % con 45-60 s de trote, en la segunda mitad.",
+     "km": 5,
+     "optional": false,
+     "id": "2027-01-25-0"
+    },
+    {
+     "type": "gym",
+     "name": "Empuje (suave)",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Press de banca",
+       "sets": "2",
+       "reps": "8",
+       "rpe": "6-7",
+       "rest": "2-3 min",
+       "notes": "Tempo 3-1-1. Codos a 45°, tensión en las piernas."
+      },
+      {
+       "name": "Press inclinado con mancuernas",
+       "sets": "2",
+       "reps": "8",
+       "rpe": "6-7",
+       "rest": "1-2 min",
+       "notes": "Retracción escapular, tensión en las piernas."
+      },
+      {
+       "name": "Press militar con mancuernas",
+       "sets": "2",
+       "reps": "8",
+       "rpe": "6-7",
+       "rest": "1-2 min",
+       "notes": "Glúteos activos, core apretado, codos hacia delante y arriba."
+      },
+      {
+       "name": "Vuelos laterales",
+       "sets": "2",
+       "reps": "12",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": "Sin balanceo."
+      }
+     ],
+     "note": "",
+     "id": "2027-01-25-1"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "week": 11,
+   "sessions": [
+    {
+     "type": "gym",
+     "name": "Tracción (suave)",
+     "optional": false,
+     "exercises": [
+      {
+       "name": "Remo con barra",
+       "sets": "2",
+       "reps": "8",
+       "rpe": "6-7",
+       "rest": "2-3 min",
+       "notes": "Enfoque en dorsales."
+      },
+      {
+       "name": "Dorsalera agarre prono",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "6-7",
+       "rest": "1-2 min",
+       "notes": "Codos abajo."
+      },
+      {
+       "name": "Remo a un brazo en máquina",
+       "sets": "2",
+       "reps": "10",
+       "rpe": "6-7",
+       "rest": "1 min",
+       "notes": ""
+      }
+     ],
+     "note": "",
+     "id": "2027-01-26-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "week": 11,
+   "sessions": [
+    {
+     "type": "mobility",
+     "title": "Movilidad + activación (15 min)",
+     "details": "Sin pierna. Puente de glúteo, plancha.",
+     "optional": true,
+     "id": "2027-01-27-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "week": 11,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "2 km + 3 × 1 km a ritmo MM (2 min) + 1,5 km",
+     "details": "Corta y controlada, para llegar afilado.",
+     "km": 7,
+     "optional": false,
+     "id": "2027-01-28-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "week": 11,
+   "sessions": []
+  },
+  {
+   "date": "2027-01-30",
+   "week": 11,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "Opcional: 15 min de trote + 3 pasadas",
+     "details": "Solo para soltar piernas.",
+     "km": 2.5,
+     "optional": true,
+     "id": "2027-01-30-0"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "week": 11,
+   "sessions": [
+    {
+     "type": "run",
+     "title": "MEDIA MARATÓN CASTELLÓN",
+     "details": "Km 0-5 a ritmo MM + 5 s · km 5-16 a ritmo MM · km 16-21 aprieta. Geles en el km 7 y 14.",
+     "km": 21.1,
+     "optional": false,
+     "milestone": "Media maratón",
+     "id": "2027-01-31-0"
+    }
+   ]
+  }
+ ]
+}
