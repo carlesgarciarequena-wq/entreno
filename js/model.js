@@ -266,3 +266,19 @@ export function exportPlanForClaude(state) {
   return JSON.stringify({ ...state.plan, format: 'tracker-plan/1' }, null, 1);
 }
 export function currentWeekMonday(date) { return mondayOf(date); }
+
+// Actualiza el plan con la versión publicada: conserva los días pasados (y lo marcado) y toma los de hoy en adelante.
+export function mergePublishedPlan(state, pub, today) {
+  const past = state.plan.days.filter((d) => d.date < today);
+  const future = pub.days.filter((d) => d.date >= today);
+  state.plan = { ...pub, goal: state.plan.goal || pub.goal, days: [...past, ...future] };
+  // quita marcas de sesiones futuras que ya no existen
+  for (const d of Object.keys(state.done)) {
+    if (d < today) continue;
+    const ids = new Set((future.find((x) => x.date === d)?.sessions || []).map((s) => s.id));
+    for (const id of Object.keys(state.done[d])) if (!ids.has(id)) delete state.done[d][id];
+  }
+}
+export function publishedIsNewer(state, pub) {
+  return pub && pub.id === state.plan.id && (pub.revision || '') > (state.plan.revision || '');
+}

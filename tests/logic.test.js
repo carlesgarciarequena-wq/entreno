@@ -115,6 +115,7 @@ test('OCR de carrera', () => {
   assert.equal(r.seconds, 52 * 60 + 8);
 });
 
+import { setDone } from '../js/model.js';
 import { editSession, moveSession, importStrongHistory, isDone, dayOf } from '../js/model.js';
 test('editar sesión para todas las semanas y mover', () => {
   const st = emptyState(structuredClone(plan));
@@ -155,4 +156,21 @@ test('CSV de Strava', () => {
   assert.equal(importStravaRuns(st, runs), 1);
   assert.equal(importStravaRuns(st, runs), 0);
   assert.equal(dayStats(st, '2026-12-06').done, 1);
+});
+
+import { mergePublishedPlan, publishedIsNewer } from '../js/model.js';
+test('actualizar al plan publicado conserva el pasado', () => {
+  const st = emptyState(structuredClone(plan));
+  st.plan.revision = '';
+  const pub = structuredClone(plan);
+  pub.revision = 'z';
+  pub.days.find((d) => d.date === '2026-12-25').sessions = [];
+  setDone(st, '2026-12-14', '2026-12-14-0', true);
+  setDone(st, '2026-12-25', '2026-12-25-0', true);
+  assert.ok(publishedIsNewer(st, pub));
+  mergePublishedPlan(st, pub, '2026-12-16');
+  assert.equal(dayOf(st, '2026-12-25').sessions.length, 0);
+  assert.ok(isDone(st, '2026-12-14', '2026-12-14-0'));
+  assert.ok(!isDone(st, '2026-12-25', '2026-12-25-0'));
+  assert.ok(!publishedIsNewer(st, pub));
 });

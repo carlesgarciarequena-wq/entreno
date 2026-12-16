@@ -3,7 +3,7 @@ import { I } from '../icons.js';
 import { dayOf, weekOf, weekInfo, dayStats, isDone, setDone, runLogsOn, gymLogsOn, sessionsOf } from '../model.js';
 import { suggest, targetLabel } from '../progression.js';
 import { parseStrongCSV } from '../strong.js';
-import { importStrongHistory, unmappedStrongNames, importStravaRuns } from '../model.js';
+import { importStrongHistory, unmappedStrongNames, importStravaRuns, mergePublishedPlan } from '../model.js';
 import { parseStravaCSV } from '../runs.js';
 
 const open = new Set();
@@ -118,6 +118,11 @@ export default {
     const w = weekOf(state, date);
     const note = w ? weekInfo(state, w).note : '';
     let html = header(ctx, date);
+    if (ctx.pendingPlan) {
+      html += `<section class="card mx mt12 card-pad col" style="gap:10px;border-color:var(--green)">
+        <span style="font-size:14px;line-height:1.4"><b>Plan actualizado disponible.</b> Cambia los días desde hoy; lo que ya has hecho y marcado se mantiene.</span>
+        <button class="btn" data-act="updatePlan">Actualizar plan</button></section>`;
+    }
     if (sessions.length) {
       html += `<div class="pad mt16 col" style="gap:6px"><div class="between label"><span>Progreso del día</span><span style="color:var(--text)">${st.done} / ${st.total} sesiones${st.optDone ? ` (+${st.optDone} opcional)` : ''}</span></div>
         <div class="bar-track"><div class="bar-fill" style="width:${Math.round((st.pct ?? 0) * 100)}%"></div></div></div>`;
@@ -149,6 +154,11 @@ export default {
       const id = el.dataset.id;
       setDone(ctx.state, date, id, !isDone(ctx.state, date, id));
       ctx.save(); ctx.render();
+    },
+    updatePlan(el, ev, ctx) {
+      mergePublishedPlan(ctx.state, ctx.pendingPlan, ctx.today);
+      ctx.pendingPlan = null;
+      ctx.save(); ctx.toast('Plan actualizado.'); ctx.render();
     },
     async strava(el, ev, ctx) {
       const f = el.files?.[0]; if (!f) return;

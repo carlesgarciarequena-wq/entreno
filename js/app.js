@@ -1,6 +1,7 @@
 // Arranque, rutas y utilidades de interfaz.
 import { loadState, saveState, emptyState, requestPersistence } from './store.js';
 import { todayISO, esc } from './util.js';
+import { publishedIsNewer } from './model.js';
 import { I } from './icons.js';
 import hoy from './views/hoy.js';
 import importar from './views/importar.js';
@@ -79,10 +80,21 @@ async function boot() {
     return;
   }
   requestPersistence();
+  checkPublishedPlan();
   window.addEventListener('hashchange', render);
   render();
   // Si cambia el día con la app abierta, refresca al volver
   document.addEventListener('visibilitychange', () => { if (!document.hidden && ctx.today !== todayISO()) render(); });
+}
+
+// Comprueba si hay una versión nueva del plan publicada (cuando hay internet).
+async function checkPublishedPlan() {
+  try {
+    const res = await fetch(`data/plan.json?t=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) return;
+    const pub = await res.json();
+    if (publishedIsNewer(state, pub)) { ctx.pendingPlan = pub; render(); }
+  } catch (e) { /* sin conexión */ }
 }
 
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
