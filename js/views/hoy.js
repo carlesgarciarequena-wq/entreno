@@ -2,6 +2,8 @@ import { esc, fmtDayLong, addDays, diffDays, num, fmtDuration, fmtPace, cap, DOW
 import { I } from '../icons.js';
 import { dayOf, weekOf, weekInfo, dayStats, isDone, setDone, runLogsOn, gymLogsOn, sessionsOf } from '../model.js';
 import { suggest, targetLabel } from '../progression.js';
+import { parseStrongCSV } from '../strong.js';
+import { importStrongHistory, unmappedStrongNames } from '../model.js';
 
 const open = new Set();
 const ICON = { up: '▲', eq: '=', new: '?', down: '▼' };
@@ -119,8 +121,12 @@ export default {
       html += `<div class="pad mt16 col" style="gap:6px"><div class="between label"><span>Progreso del día</span><span style="color:var(--text)">${st.done} / ${st.total} sesiones${st.optDone ? ` (+${st.optDone} opcional)` : ''}</span></div>
         <div class="bar-track"><div class="bar-fill" style="width:${Math.round((st.pct ?? 0) * 100)}%"></div></div></div>`;
     }
-    if (!state.logs.length && date === ctx.today) {
-      html += `<a class="card mx mt12 card-pad row" href="#/plan" style="color:var(--text)"><span class="grow" style="font-size:14px"><b>Primer paso:</b> importa tu historial de Strong para tener pesos sugeridos desde hoy.</span>${I.next()}</a>`;
+    if (!state.importedCSV && date === ctx.today) {
+      html += `<section class="card mx mt12 card-pad col" style="gap:10px">
+        <span style="font-size:14px;line-height:1.4"><b>Primer paso:</b> importa tu historial de Strong para tener pesos sugeridos y gráficos desde hoy.</span>
+        <span class="sub" style="line-height:1.4">En Strong: Ajustes → Exportar datos. Guarda el CSV en Archivos y elígelo aquí.</span>
+        <label class="btn" style="cursor:pointer">${I.upload()} Importar historial de Strong (CSV)<input type="file" accept=".csv,text/csv,text/plain,text/comma-separated-values" class="hidden" data-act="csv" data-on="change"></label>
+      </section>`;
     }
     for (const s of sessions) html += s.type === 'run' ? runCard(ctx, date, s) : s.type === 'gym' ? gymCard(ctx, date, s) : mobilityCard(ctx, date, s);
     if (!sessions.length) html += `<section class="card mx mt12 card-pad"><span class="h2">Descanso</span><p class="sub" style="margin:4px 0 0">${day ? 'No hay nada planificado. Recupera bien.' : 'Este día está fuera del plan.'}</p></section>`;
@@ -140,6 +146,16 @@ export default {
       const id = el.dataset.id;
       setDone(ctx.state, date, id, !isDone(ctx.state, date, id));
       ctx.save(); ctx.render();
+    },
+    async csv(el, ev, ctx) {
+      const f = el.files?.[0]; if (!f) return;
+      try {
+        const n = importStrongHistory(ctx.state, parseStrongCSV(await f.text()));
+        ctx.save();
+        const um = unmappedStrongNames(ctx.state).length;
+        ctx.toast(`${n} entrenos importados.${um ? ` ${um} ejercicios por emparejar en Plan y objetivo.` : ''}`);
+        ctx.render();
+      } catch (e) { ctx.toast(e.message); }
     },
     ex(el, ev, ctx) {
       const k = el.dataset.key;

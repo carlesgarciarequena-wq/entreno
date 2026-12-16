@@ -26,11 +26,21 @@ export default {
     const w = Math.min(W, Math.max(0, weekOf(state, today) || 0));
     const unmapped = unmappedStrongNames(state);
     const names = allPlanExerciseNames(state);
+    const historyBlock = `    <div class="mx mt16 col" style="gap:8px"><span class="caps">Historial de Strong</span>
+      <label class="btn dark" style="cursor:pointer">${I.upload()} Importar CSV de Strong${state.importedCSV ? ' (ya importado)' : ''}<input type="file" accept=".csv,text/csv,text/plain" class="hidden" data-act="csv" data-on="change"></label>
+      <span class="sub" style="line-height:1.4">En Strong: Ajustes → Exportar datos. Guarda el archivo y elígelo aquí.</span>
+      ${unmapped.length ? `<div class="card"><div class="card-head"><span class="label">${unmapped.length} ejercicios de Strong sin emparejar</span></div><div class="list">
+        ${unmapped.slice(0, 30).map((n) => `<div class="col" style="padding:10px 14px;gap:6px"><span style="font-size:13px">${esc(n)}</span>
+        <select class="input" data-act="mapName" data-on="change" data-n="${esc(n)}"><option value="">Sin emparejar</option>${names.map((x) => `<option value="${esc(x)}">${esc(x)}</option>`).join('')}</select></div>`).join('')}
+      </div></div>` : ''}
+    </div>
+`;
     return `
     <div class="pad col" style="gap:8px">
       <a class="link-btn" href="#/hoy">${I.back()} Hoy</a>
       <h1 class="title">Plan y objetivo</h1>
     </div>
+    ${state.importedCSV ? '' : historyBlock}
     <div class="card mx mt12 card-pad col" style="gap:10px">
       <span class="label">Plan activo</span>
       <span class="h2" style="font-size:22px">${esc(p.name)}</span>
@@ -54,14 +64,7 @@ export default {
     </div>
     <div class="mx mt16 col" style="gap:6px"><span class="caps">Planes anteriores</span>
       <div class="card list">${state.archivedPlans.length ? state.archivedPlans.map((a) => `<div style="padding:10px 14px;font-size:14px">${esc(a.name)} <span class="muted">· ${esc(fmtDayShort(a.start))} – ${esc(fmtDayShort(a.end))}</span></div>`).join('') : '<span class="empty">Todavía no hay ninguno archivado.</span>'}</div></div>
-    <div class="mx mt16 col" style="gap:8px"><span class="caps">Historial de Strong</span>
-      <label class="btn dark" style="cursor:pointer">${I.upload()} Importar CSV de Strong${state.importedCSV ? ' (ya importado)' : ''}<input type="file" accept=".csv,text/csv,text/plain" class="hidden" data-act="csv" data-on="change"></label>
-      <span class="sub" style="line-height:1.4">En Strong: Ajustes → Exportar datos. Guarda el archivo y elígelo aquí.</span>
-      ${unmapped.length ? `<div class="card"><div class="card-head"><span class="label">${unmapped.length} ejercicios de Strong sin emparejar</span></div><div class="list">
-        ${unmapped.slice(0, 30).map((n) => `<div class="col" style="padding:10px 14px;gap:6px"><span style="font-size:13px">${esc(n)}</span>
-        <select class="input" data-act="mapName" data-on="change" data-n="${esc(n)}"><option value="">Sin emparejar</option>${names.map((x) => `<option value="${esc(x)}">${esc(x)}</option>`).join('')}</select></div>`).join('')}
-      </div></div>` : ''}
-    </div>
+    ${state.importedCSV ? historyBlock : ''}
     <div class="mx mt16 col" style="gap:8px"><span class="caps">Copia de seguridad</span>
       <div class="tiles" style="grid-template-columns:repeat(2,minmax(0,1fr))">
         <button class="btn dark" data-act="backup">${I.download(16)} Exportar copia</button>
