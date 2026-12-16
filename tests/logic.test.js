@@ -139,3 +139,20 @@ test('CSV marca sesiones como hechas', () => {
   assert.ok(isDone(st, '2026-12-09', s.id));
   assert.equal(st.logs[0].exercises[0].exercise, 'Sentadilla');
 });
+
+import { parseStravaCSV, parseStravaDate } from '../js/runs.js';
+import { importStravaRuns } from '../js/model.js';
+test('CSV de Strava', () => {
+  const csv = 'ID de actividad,Fecha de la actividad,Nombre de la actividad,Tipo de actividad,Descripción de la actividad,Tiempo transcurrido,Distancia,Tiempo transcurrido,Tiempo en movimiento,Distancia\n' +
+    '1,"6 dic 2026, 8:00:00",Maratón,Carrera,,7900,"25,04",7900.0,7709.0,25040.0\n' +
+    '2,"6 dic 2026, 18:00:00",Pesas,Entrenamiento con pesas,,3600,0,3600.0,3600.0,0.0\n';
+  const runs = parseStravaCSV(csv);
+  assert.equal(runs.length, 1);
+  assert.equal(runs[0].km, 25.04);
+  assert.equal(runs[0].seconds, 7709);
+  assert.match(parseStravaDate('Dec 13, 2025, 4:05:31 PM'), /^2025-12-1[34]$/);
+  const st = emptyState(structuredClone(plan));
+  assert.equal(importStravaRuns(st, runs), 1);
+  assert.equal(importStravaRuns(st, runs), 0);
+  assert.equal(dayStats(st, '2026-12-06').done, 1);
+});

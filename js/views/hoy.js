@@ -3,7 +3,8 @@ import { I } from '../icons.js';
 import { dayOf, weekOf, weekInfo, dayStats, isDone, setDone, runLogsOn, gymLogsOn, sessionsOf } from '../model.js';
 import { suggest, targetLabel } from '../progression.js';
 import { parseStrongCSV } from '../strong.js';
-import { importStrongHistory, unmappedStrongNames } from '../model.js';
+import { importStrongHistory, unmappedStrongNames, importStravaRuns } from '../model.js';
+import { parseStravaCSV } from '../runs.js';
 
 const open = new Set();
 const ICON = { up: '▲', eq: '=', new: '?', down: '▼' };
@@ -121,11 +122,13 @@ export default {
       html += `<div class="pad mt16 col" style="gap:6px"><div class="between label"><span>Progreso del día</span><span style="color:var(--text)">${st.done} / ${st.total} sesiones${st.optDone ? ` (+${st.optDone} opcional)` : ''}</span></div>
         <div class="bar-track"><div class="bar-fill" style="width:${Math.round((st.pct ?? 0) * 100)}%"></div></div></div>`;
     }
-    if (!state.importedCSV && date === ctx.today) {
+    if ((!state.importedCSV || !state.importedStrava) && date === ctx.today) {
       html += `<section class="card mx mt12 card-pad col" style="gap:10px">
-        <span style="font-size:14px;line-height:1.4"><b>Primer paso:</b> importa tu historial de Strong para tener pesos sugeridos y gráficos desde hoy.</span>
-        <span class="sub" style="line-height:1.4">En Strong: Ajustes → Exportar datos. Guarda el CSV en Archivos y elígelo aquí.</span>
-        <label class="btn" style="cursor:pointer">${I.upload()} Importar historial de Strong (CSV)<input type="file" accept=".csv,text/csv,text/plain,text/comma-separated-values" class="hidden" data-act="csv" data-on="change"></label>
+        <span style="font-size:14px;line-height:1.4"><b>Primer paso:</b> importa tu historial para tener pesos sugeridos, km y gráficos desde hoy.</span>
+        ${!state.importedCSV ? `<label class="btn" style="cursor:pointer">${I.upload()} Historial de Strong (CSV)<input type="file" accept=".csv,text/csv,text/plain,text/comma-separated-values" class="hidden" data-act="csv" data-on="change"></label>
+        <span class="sub" style="line-height:1.4">Strong: Ajustes → Exportar datos.</span>` : ''}
+        ${!state.importedStrava ? `<label class="btn ${state.importedCSV ? '' : 'ghost'}" style="cursor:pointer">${I.run(18)} Carreras de Strava (activities.csv)<input type="file" accept=".csv,text/csv,text/plain,text/comma-separated-values" class="hidden" data-act="strava" data-on="change"></label>
+        <span class="sub" style="line-height:1.4">Strava web: Ajustes → Mi cuenta → Descargar o eliminar tu cuenta → Solicitar archivo. Del .zip, el archivo activities.csv.</span>` : ''}
       </section>`;
     }
     for (const s of sessions) html += s.type === 'run' ? runCard(ctx, date, s) : s.type === 'gym' ? gymCard(ctx, date, s) : mobilityCard(ctx, date, s);
@@ -146,6 +149,13 @@ export default {
       const id = el.dataset.id;
       setDone(ctx.state, date, id, !isDone(ctx.state, date, id));
       ctx.save(); ctx.render();
+    },
+    async strava(el, ev, ctx) {
+      const f = el.files?.[0]; if (!f) return;
+      try {
+        const n = importStravaRuns(ctx.state, parseStravaCSV(await f.text()));
+        ctx.save(); ctx.toast(`${n} carreras importadas de Strava.`); ctx.render();
+      } catch (e) { ctx.toast(e.message); }
     },
     async csv(el, ev, ctx) {
       const f = el.files?.[0]; if (!f) return;

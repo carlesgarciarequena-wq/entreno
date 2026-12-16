@@ -147,6 +147,20 @@ export function unmappedStrongNames(state, days = 120) {
   return [...set].sort();
 }
 
+export function importStravaRuns(state, runs) {
+  let n = 0;
+  for (const r of runs) {
+    const dup = state.runs.some((x) => (r.stravaId && x.stravaId === r.stravaId) || (x.date === r.date && Math.abs(x.km - r.km) < 0.05));
+    if (dup) continue;
+    state.runs.push({ id: uid(), date: r.date, km: r.km, seconds: r.seconds, source: 'strava', stravaId: r.stravaId, note: r.name || '' });
+    const s = sessionsOf(state, r.date).find((x) => x.type === 'run' && !isDone(state, r.date, x.id));
+    if (s) setDone(state, r.date, s.id, true);
+    n++;
+  }
+  state.importedStrava = true;
+  return n;
+}
+
 export function saveRun(state, { date, km, seconds, source = 'manual', note = '' }) {
   const run = { id: uid(), date, km, seconds, source, note };
   state.runs.push(run);

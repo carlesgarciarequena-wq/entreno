@@ -1,7 +1,8 @@
 import { esc, fmtDayShort, diffDays, iso } from '../util.js';
 import { I } from '../icons.js';
-import { weekOf, planWeeks, validatePlan, replacePlan, exportPlanForClaude, importStrongHistory, unmappedStrongNames, allPlanExerciseNames } from '../model.js';
+import { importStravaRuns, weekOf, planWeeks, validatePlan, replacePlan, exportPlanForClaude, importStrongHistory, unmappedStrongNames, allPlanExerciseNames } from '../model.js';
 import { parseStrongCSV } from '../strong.js';
+import { parseStravaCSV } from '../runs.js';
 
 let showImport = false;
 let planText = '';
@@ -65,6 +66,10 @@ export default {
     <div class="mx mt16 col" style="gap:6px"><span class="caps">Planes anteriores</span>
       <div class="card list">${state.archivedPlans.length ? state.archivedPlans.map((a) => `<div style="padding:10px 14px;font-size:14px">${esc(a.name)} <span class="muted">· ${esc(fmtDayShort(a.start))} – ${esc(fmtDayShort(a.end))}</span></div>`).join('') : '<span class="empty">Todavía no hay ninguno archivado.</span>'}</div></div>
     ${state.importedCSV ? historyBlock : ''}
+    <div class="mx mt16 col" style="gap:8px"><span class="caps">Carreras de Strava</span>
+      <label class="btn dark" style="cursor:pointer">${I.upload()} Importar activities.csv de Strava${state.importedStrava ? ' (ya importado)' : ''}<input type="file" accept=".csv,text/csv,text/plain" class="hidden" data-act="strava" data-on="change"></label>
+      <span class="sub" style="line-height:1.4">En strava.com: Ajustes → Mi cuenta → Descargar o eliminar tu cuenta → Solicitar archivo. Del .zip que te llega por email, elige activities.csv. Puedes volver a importarlo: no duplica carreras.</span>
+    </div>
     <div class="mx mt16 col" style="gap:8px"><span class="caps">Copia de seguridad</span>
       <div class="tiles" style="grid-template-columns:repeat(2,minmax(0,1fr))">
         <button class="btn dark" data-act="backup">${I.download(16)} Exportar copia</button>
@@ -104,6 +109,13 @@ export default {
         ctx.save();
         ctx.toast(`${n} entrenos importados.`);
         ctx.render();
+      } catch (e) { ctx.toast(e.message); }
+    },
+    async strava(el, ev, ctx) {
+      const f = el.files?.[0]; if (!f) return;
+      try {
+        const n = importStravaRuns(ctx.state, parseStravaCSV(await f.text()));
+        ctx.save(); ctx.toast(`${n} carreras importadas de Strava.`); ctx.render();
       } catch (e) { ctx.toast(e.message); }
     },
     mapName(el, ev, ctx) {
