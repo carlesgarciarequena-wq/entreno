@@ -102,7 +102,7 @@ function running(ctx) {
       ${pred.map((p) => `<div class="tile" style="background:var(--surface2)"><span class="label">${p.label}</span>
         <span class="v">${p.sec ? fmtDuration(p.sec) : '–'}</span><span class="sub">${p.sec ? `${fmtPace(p.sec, p.km)} · según ${num(p.from.km, 1)} km del ${fmtDayShort(p.from.date)}` : 'sin datos'}</span></div>`).join('')}
     </div>
-    <span class="sub mt8" style="display:block;line-height:1.4">Cada marca sale de tu mejor carrera reciente de distancia parecida (entre 0,8 y 1,5 veces), con la fórmula de Riegel. Los rodajes suaves no cuentan como esfuerzo máximo, así que tus marcas reales a tope suelen ser algo mejores. Se afina con el test 10K.</span>
+    <span class="sub mt8" style="display:block;line-height:1.4">Cada marca sale de tu mejor carrera reciente de esa distancia o más larga (nunca de una más corta), con la fórmula de Riegel. Los rodajes suaves no cuentan como esfuerzo máximo, así que tus marcas reales a tope suelen ser algo mejores. Se afina con el test 10K.</span>
   </div>` : '';
   return `${predHtml}
   <div class="card mx mt12 card-pad">

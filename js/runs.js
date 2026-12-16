@@ -103,7 +103,7 @@ export function parseStravaCSV(text) {
   return out.sort((a, b) => a.date.localeCompare(b.date));
 }
 
-// Estimación de marcas con la fórmula de Riegel (T2 = T1 · (D2/D1)^1.06) usando el mejor esfuerzo reciente de distancia parecida.
+// Estimación de marcas con la fórmula de Riegel (T2 = T1 · (D2/D1)^1.06) usando el mejor esfuerzo reciente de igual o mayor distancia.
 export const TARGETS = [{ label: '5K', km: 5 }, { label: '10K', km: 10 }, { label: '15K', km: 15 }, { label: 'Media', km: 21.0975 }];
 export function predictRaces(runs, today, days = 90) {
   const since = new Date(today); since.setDate(since.getDate() - days);
@@ -112,8 +112,8 @@ export function predictRaces(runs, today, days = 90) {
   if (!recent.length) return null;
   return TARGETS.map((t) => {
     let best = null;
-    // Solo carreras de distancia parecida (entre 0,8 y 1,5 veces la distancia objetivo).
-    let pool = recent.filter((r) => r.km >= t.km * 0.8 && r.km <= t.km * 1.5);
+    // Carreras de al menos el 80 % de la distancia objetivo: se puede estimar hacia abajo (de 21 a 15), no hacia arriba.
+    let pool = recent.filter((r) => r.km >= t.km * 0.8);
     // Si no hay ninguna, la más cercana en distancia
     if (!pool.length) {
       const near = [...recent].sort((a, b) => Math.abs(Math.log(a.km / t.km)) - Math.abs(Math.log(b.km / t.km)))[0];
