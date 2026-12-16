@@ -1,6 +1,6 @@
 // Sobrecarga progresiva: 1RM estimado, historial por ejercicio y peso sugerido.
 import { liftKey, defaultIncrement } from './exercises.js';
-import { num } from './util.js';
+import { num, fmtDayShort as fmtShort } from './util.js';
 
 export function rpeNum(rpe) {
   if (rpe == null || rpe === '') return null;
@@ -94,7 +94,8 @@ export function suggest(state, ex, date) {
   if (!H.length) return { kind: 'calibrate', label: 'Calibrar', status: 'new', last: 'sin historial' };
   const last = H[H.length - 1];
   const lastKg = topKg(last);
-  const lastText = entrySummary(last);
+  const age = Math.round((new Date(date) - new Date(last.date)) / 86400000);
+  const lastText = entrySummary(last) + (age > 21 ? ` (${fmtShort(last.date)})` : '');
   const allTop = last.sets.every((s) => s.reps >= main.hi);
   const below = last.sets.some((s) => s.reps < main.lo);
   const rpeHigh = last.rpe != null && last.rpe > rpe + 0.5;

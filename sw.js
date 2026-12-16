@@ -1,5 +1,5 @@
 // Service worker: la app funciona sin internet y se actualiza sola al publicar una versión nueva.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE = `entreno-${VERSION}`;
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'data/plan.json',

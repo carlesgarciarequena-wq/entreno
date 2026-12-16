@@ -1,5 +1,5 @@
 // Operaciones sobre el estado: plan, sesiones, cumplimiento e importaciones.
-import { addDays, mondayOf, diffDays, uid } from './util.js';
+import { addDays, mondayOf, diffDays, uid, iso } from './util.js';
 import { resolveExercise } from './exercises.js';
 import { history, trend } from './progression.js';
 
@@ -136,9 +136,14 @@ export function importStrongHistory(state, workouts) {
   return n;
 }
 
-export function unmappedStrongNames(state) {
+// Ejercicios de Strong sin emparejar de los últimos meses (lo antiguo no hace falta emparejarlo).
+export function unmappedStrongNames(state, days = 120) {
+  const since = addDays(iso(new Date()), -days);
   const set = new Set();
-  for (const l of state.logs) for (const e of l.exercises) if (!state.mapping[e.strongName] && !e.exercise) set.add(e.strongName);
+  for (const l of state.logs) {
+    if (l.date < since) continue;
+    for (const e of l.exercises) if (!state.mapping[e.strongName] && !e.exercise) set.add(e.strongName);
+  }
   return [...set].sort();
 }
 

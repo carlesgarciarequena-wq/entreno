@@ -1,5 +1,5 @@
 // Lectura de entrenos de Strong: texto compartido y exportación CSV.
-import { MONTHS, iso, parseNum } from './util.js';
+import { MONTHS, iso, parseNum, norm } from './util.js';
 
 const EN_MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
 const SET_RE = /^(?:serie|set)\s+([^:]+):\s*(.*)$/i;
@@ -103,18 +103,19 @@ export function parseStrongCSV(text) {
   const lines = String(text || '').replace(/\r/g, '').split('\n').filter((l) => l.trim());
   if (!lines.length) return [];
   const sep = (lines[0].match(/;/g) || []).length > (lines[0].match(/,/g) || []).length ? ';' : ',';
-  const head = splitCSVLine(lines[0], sep).map((h) => h.trim().toLowerCase());
-  const col = (...names) => head.findIndex((h) => names.includes(h));
-  const iDate = col('date', 'fecha'), iName = col('workout name', 'nombre del entrenamiento', 'entrenamiento'),
-    iEx = col('exercise name', 'nombre del ejercicio', 'ejercicio'), iOrder = col('set order', 'orden de la serie', 'serie'),
-    iW = col('weight', 'peso'), iR = col('reps', 'repeticiones'), iRpe = col('rpe'), iUnit = col('weight unit', 'unidad de peso');
+  const head = splitCSVLine(lines[0], sep).map((h) => norm(h));
+  // Admite cabeceras en inglés y en español ("Nombre de entrenamiento", "Rep.", etc.)
+  const col = (...names) => head.findIndex((h) => names.map(norm).includes(h));
+  const iDate = col('date', 'fecha'), iName = col('workout name', 'nombre de entrenamiento', 'nombre del entrenamiento', 'entrenamiento'),
+    iEx = col('exercise name', 'nombre del ejercicio', 'nombre de ejercicio', 'ejercicio'), iOrder = col('set order', 'orden de la serie', 'serie'),
+    iW = col('weight', 'peso'), iR = col('reps', 'rep', 'rep.', 'repeticiones'), iRpe = col('rpe'), iUnit = col('weight unit', 'unidad de peso');
   if (iDate < 0 || iEx < 0 || iR < 0) throw new Error('El CSV no parece una exportación de Strong (faltan columnas Date / Exercise Name / Reps).');
   const workouts = new Map();
   for (const line of lines.slice(1)) {
     const c = splitCSVLine(line, sep);
     const d = parseStrongDate(c[iDate] || '');
     if (!d) continue;
-    const reps = parseInt(c[iR], 10);
+    const reps = Math.round(parseNum(c[iR]) || 0);
     if (!reps) continue;
     const key = `${c[iDate]}|${iName >= 0 ? c[iName] : ''}`;
     if (!workouts.has(key)) workouts.set(key, { name: iName >= 0 ? c[iName] : 'Strong', date: d.date, time: d.time, exercises: [] });
