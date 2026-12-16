@@ -102,3 +102,22 @@ export function parseStravaCSV(text) {
   }
   return out.sort((a, b) => a.date.localeCompare(b.date));
 }
+
+// Estimación de marcas con la fórmula de Riegel (T2 = T1 · (D2/D1)^1.06) usando el mejor esfuerzo reciente.
+export const TARGETS = [{ label: '5K', km: 5 }, { label: '10K', km: 10 }, { label: '15K', km: 15 }, { label: 'Media', km: 21.0975 }];
+export function predictRaces(runs, today, days = 90) {
+  const since = new Date(today); since.setDate(since.getDate() - days);
+  const sinceISO = since.toISOString().slice(0, 10);
+  const recent = runs.filter((r) => r.date >= sinceISO && r.km >= 3 && r.seconds > 0);
+  if (!recent.length) return null;
+  return TARGETS.map((t) => {
+    let best = null;
+    for (const r of recent) {
+      // Extrapolar desde distancias mucho más cortas sale optimista: como mucho ×2,5 la distancia corrida.
+      if (t.km / r.km > 2.5) continue;
+      const sec = r.seconds * (t.km / r.km) ** 1.06;
+      if (!best || sec < best.sec) best = { sec, from: r };
+    }
+    return { ...t, ...(best || {}) };
+  });
+}

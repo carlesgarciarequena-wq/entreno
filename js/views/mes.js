@@ -33,7 +33,7 @@ export default {
       if (goal && goal.date === date) tag = 'META';
       if (date === today && !tag) tag = 'HOY';
       cells.push(`<a class="c ${cls} ${date === today ? 'today' : ''}" href="#/hoy?d=${date}" aria-label="${esc(fmtDayLong(date))}: ${st.total ? `${st.done} de ${st.total} sesiones` : 'sin sesiones'}">
-        <span class="n">${d}</span><span class="t" style="color:${cls === 'full' || cls === 'part' ? '#FFD9DD' : 'var(--muted)'}">${esc(tag)}</span></a>`);
+        <span class="n">${d}</span><span class="t" style="color:${cls === 'full' ? '#0B3D1E' : cls === 'part' ? '#B8F0CE' : 'var(--muted)'}">${esc(tag)}</span></a>`);
     }
     if (goal && monthStr(goal.date) === m && !keys.some((k) => k.date === goal.date)) keys.push({ date: goal.date, text: goal.name, done: false });
     keys.sort((a, b) => a.date.localeCompare(b.date));
@@ -48,8 +48,8 @@ export default {
       <div class="cal" style="margin-bottom:8px">${['L', 'M', 'X', 'J', 'V', 'S', 'D'].map((d) => `<span class="h">${d}</span>`).join('')}</div>
       <div class="cal">${cells.join('')}</div>
       <div class="row mt12" style="flex-wrap:wrap;gap:12px;font-size:12px;color:var(--text2)">
-        <span class="row" style="gap:5px"><span class="sdot" style="background:var(--red);border-radius:3px"></span>Completo</span>
-        <span class="row" style="gap:5px"><span class="sdot" style="background:#5A1420;border-radius:3px"></span>Parcial</span>
+        <span class="row" style="gap:5px"><span class="sdot" style="background:var(--green);border-radius:3px"></span>Completo</span>
+        <span class="row" style="gap:5px"><span class="sdot" style="background:#1E4D30;border-radius:3px"></span>Parcial</span>
         <span class="row" style="gap:5px"><span class="sdot" style="border:1px solid var(--line2);border-radius:3px"></span>Pendiente o descanso</span>
       </div>
     </div>

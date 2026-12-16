@@ -149,7 +149,8 @@ export function trend(state, planName) {
   } else if (pts.length === 1) status = 'new';
   let stalled = false;
   if (pts.length >= 4) {
-    const before = Math.max(...pts.slice(0, -3).map((p) => p.e1));
+    // Compara las 3 últimas sesiones con las 5 anteriores (no con récords de hace años)
+    const before = Math.max(...pts.slice(-8, -3).map((p) => p.e1));
     const recent = Math.max(...pts.slice(-3).map((p) => p.e1));
     stalled = recent <= before * 1.005;
   }

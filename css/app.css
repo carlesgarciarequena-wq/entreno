@@ -82,8 +82,8 @@ label.field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; 
 .cal .c { height: 46px; border-radius: 10px; border: 1px solid transparent; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; background: none; padding: 0; color: var(--text); }
 .cal .c .n { font-family: var(--display); font-size: 15px; font-weight: 700; }
 .cal .c .t { font-size: 10px; font-weight: 700; line-height: 1; }
-.cal .full { background: var(--red); border-color: var(--red); color: #fff; }
-.cal .part { background: #5A1420; border-color: #5A1420; color: #fff; }
+.cal .full { background: var(--green); border-color: var(--green); color: #0B0C0F; }
+.cal .part { background: #1E4D30; border-color: #1E4D30; color: #fff; }
 .cal .rest { border-color: var(--line2); color: var(--text2); }
 .cal .fut { background: var(--bar); border-color: var(--surface2); color: var(--dim); }
 .cal .today { outline: 2px solid var(--red-text); outline-offset: 1px; }
